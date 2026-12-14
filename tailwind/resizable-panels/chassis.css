@@ -1,0 +1,19 @@
+/*! Chassis · Tailwind CSS theme · Motionmart · © 2026 Motionmart. MIT License. */
+/* Tailwind CSS v4. Import this file once, after Tailwind, in your global CSS:
+ *   @import "tailwindcss";
+ *   @import "./chassis.css";
+ * The pack colours become Tailwind colours (bg-chassis-accent, text-chassis-ink, border-chassis-accent/40 ...),
+ * and changing them here recolours every Chassis component as well.
+ * Tailwind CSS v3: keep only the :root block with the hex values, and add
+ *   colors: { 'chassis-accent': 'var(--chassis-accent)', 'chassis-ink': 'var(--chassis-ink)' } to theme.extend in tailwind.config. */
+@theme {
+  --color-chassis-accent: #347231;
+  --color-chassis-ink: #ffffff;
+}
+
+@layer base {
+  :root {
+    --chassis-accent: var(--color-chassis-accent);
+    --chassis-ink: var(--color-chassis-ink);
+  }
+}

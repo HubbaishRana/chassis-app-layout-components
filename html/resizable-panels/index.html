@@ -1,0 +1,12 @@
+<!-- Resizable Panels · Motionmart · Chassis pack · © 2026 Motionmart. MIT License. -->
+<!-- Put resizable-panels.js next to this file. Works in any page, no build step. -->
+<div id="resizable-panels"></div>
+
+<script type="module">
+  import { createResizablePanels } from './resizable-panels.js';
+
+  const el = document.getElementById('resizable-panels');
+  const api = createResizablePanels(el, { onResize: (sizes) => console.log(sizes) });
+  // api.destroy() removes it again.
+  // Recolor (default #347231): set --chassis-accent and --chassis-ink on any parent.
+</script>

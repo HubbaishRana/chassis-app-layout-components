@@ -1,0 +1,12 @@
+<!-- Scroll Progress · Motionmart · Chassis pack · © 2026 Motionmart. MIT License. -->
+<!-- Put scroll-progress.js next to this file. Works in any page, no build step. -->
+<div id="scroll-progress"></div>
+
+<script type="module">
+  import { createScrollProgress } from './scroll-progress.js';
+
+  const el = document.getElementById('scroll-progress');
+  const api = createScrollProgress(el, { article: "#post" });
+  // api.destroy() removes it again.
+  // Recolor (default #347231): set --chassis-accent and --chassis-ink on any parent.
+</script>
