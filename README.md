@@ -1,12 +1,12 @@
-# Chassis: The frame of an app: a navbar, resizable panels, a file manager, reading progress with a table of contents and an action sheet
+# Chassis: free app layout components for React, Next.js, Vue and HTML
 
 [![Chassis demo: Navbar](media/chassis.jpg)](https://motionmart.store/p/chassis/navbar)
 
+Chassis is a free set of app layout components. Five components: Navbar, Resizable Panels, File Manager, Scroll Progress and Action Sheet. MIT licensed. It comes in React, Next.js, TypeScript, Vue 3, HTML/CSS/JS, Tailwind CSS and Motion, with no dependencies.
+
+**[Open the live demo](https://motionmart.store/p/chassis)**
+
 Five pieces of app shell, each with the behaviour people expect from a finished product. Navbar slides a pill to the current link, follows the section you are reading, tucks away on the way down and returns when you scroll up, and folds links into a More menu one at a time as space runs out. Resizable Panels are split panes whose dividers are real separators: drag or use the arrow keys, push a pane below its minimum and it folds shut on a spring with a tab to pull it back, double-click to reset. File Manager is a folder tree and a sortable list with multi-select, type-to-jump, inline rename, new folder and delete with undo; folder sizes are added up from their contents and rows slide to their new places. Scroll Progress builds a table of contents from the article’s own headings, fills a rail exactly as far as you have read, section by section, and works out the minutes left from the words below you. Action Sheet is the phone-style bottom sheet as a real dialog: it follows the drag, rubber-bands when pulled up, closes on a flick, traps focus and returns it. Light and dark, keyboard and screen reader ready, reduced motion, zero dependencies.
-
-Live demos of every component, with a colour picker: **[motionmart.store/p/chassis](https://motionmart.store/p/chassis)**
-
-Comes in React, Next.js, TypeScript, Vue 3, HTML/CSS/JS, Tailwind CSS, Motion. Zero dependencies. MIT licensed.
 
 ## Components
 
@@ -30,15 +30,26 @@ Pick your framework folder, then the component folder, and copy its files into y
 | `react/` React (TypeScript) | Copy both files into your components folder. No packages to install. |
 | `next/` Next.js (App Router) | Put both component files in components/. The page imports it from a Server Component. |
 | `vue/` Vue 3 | Copy both files into your components folder. No packages to install. |
-| `html/` HTML/CSS/JS | Save both files side by side and open index.html. No build step. |
+| `html/` HTML/CSS/JS | Save both files side by side and serve the folder, for example with npx serve. No build step. |
 | `tailwind/` Tailwind CSS v4 | Copy the files, and import the .css file once after tailwindcss in your global CSS. |
 | `motion/` Motion | Copy the files into one folder, then npm i motion. |
 
-With the shadcn CLI:
+Or let the shadcn CLI copy the React files for you, one component at a time or all 5 at once:
 
 ```bash
 npx shadcn@latest add https://motionmart.store/r/navbar.json
+npx motionmart add chassis
 ```
+
+### With an AI coding agent
+
+Claude Code can add Chassis for you. Connect the Motionmart server once:
+
+```bash
+claude mcp add --transport http --scope user motionmart https://motionmart.store/mcp
+```
+
+Then ask: "Add the Motionmart Chassis components to this project." Cursor and other agents: [setup for each one](https://motionmart.store/connect).
 
 ## Colour
 
@@ -49,6 +60,39 @@ The default accent is `#347231`. Set `--chassis-accent` (and `--chassis-ink` for
   --chassis-accent: #3d5a99;
 }
 ```
+
+## Questions
+
+### Do the resizable panels work from the keyboard?
+
+Yes. Each divider is a real separator: arrow keys, Home, End and Enter move it.
+
+### Does the file manager read files from disk?
+
+No. It shows the tree you pass in, with selection, sorting, rename, new folder, and delete with undo.
+
+### Does Chassis work with Next.js and Vue?
+
+Yes. The same design is here for React, Next.js, TypeScript, Vue 3, HTML/CSS/JS, Tailwind CSS and Motion. The `next/` files already have `'use client'` at the top.
+
+### Do I have to install a package?
+
+No. You copy the files into your project and they are yours to edit. Only the Motion version uses a package, `motion`.
+
+### Can I use Chassis in commercial and client work?
+
+Yes. The licence is MIT: use it, change it and ship it. Keep the copyright notice in the files.
+
+## Other free component packs
+
+- [Synapse](https://github.com/HubbaishRana/synapse-ai-ui-components): AI chat and voice UI components
+- [Seek](https://github.com/HubbaishRana/seek-command-palette): command palette and search components
+- [Stanza](https://github.com/HubbaishRana/stanza-text-editor-components): text editor components
+- [Reckon](https://github.com/HubbaishRana/reckon-calculator-components): calculator and timer components
+- [Boba](https://github.com/HubbaishRana/boba-bubble-tea-ui-components): bubble tea UI components
+- [Betta](https://github.com/HubbaishRana/betta-fish-ui-components): betta fish UI components
+
+All of them in one place: [motionmart-free](https://github.com/HubbaishRana/motionmart-free).
 
 ## License
 
